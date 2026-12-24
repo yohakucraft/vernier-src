@@ -50,7 +50,7 @@ cargo run --release --example join_wavs -- 48000 output.wav first.wav second.wav
 
 入力レートを $F_i$、出力レートを $F_o$、プロトタイプの遅延をタップ単位で $d$ とすると、入力上の位置 $t$ にある出力フレームで入力サンプル $j$ にかかる重みは次の式になる。
 
-$$c_j = H\big((t - j)\,k + d\big), \qquad k = \frac{2\min(F_i, F_o)}{F_i}$$
+$$c_j = H\big((t - j)k + d\big), \qquad k = \frac{2\min(F_i, F_o)}{F_i}$$
 
 各出力位相の係数行は、合計が 1 になるように揃える。
 

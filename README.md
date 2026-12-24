@@ -50,7 +50,7 @@ Evaluating an arbitrary output time requires reading between taps. `Kernel` over
 
 For input rate $F_i$, output rate $F_o$, and filter delay $d$ (in prototype taps), an output frame at fractional input position $t$ weights input sample $j$ by:
 
-$$c_j = H\big((t - j)\,k + d\big), \qquad k = \frac{2\min(F_i, F_o)}{F_i}$$
+$$c_j = H\big((t - j)k + d\big), \qquad k = \frac{2\min(F_i, F_o)}{F_i}$$
 
 Each phase row is normalized to sum to 1.
 
