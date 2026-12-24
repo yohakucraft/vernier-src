@@ -12,6 +12,13 @@ PCM のサンプルレートを変換する Rust のライブラリ。標準ラ�
 
 ## 使い方
 
+`Cargo.toml` に次の行を足す（Rust 1.85 以降）。
+
+```toml
+[dependencies]
+vernier-src = { git = "https://github.com/yohakucraft/vernier-src", tag = "v0.1.0" }
+```
+
 ```rust
 use std::sync::Arc;
 use vernier_src::{Error, Kernel, PhaseBank, Prototype, Ratio, Stream, quantize};

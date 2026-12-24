@@ -12,6 +12,13 @@ No filter presets are bundled; you pass in your own lowpass taps.
 
 ## Use
 
+Add this to `Cargo.toml` (Rust 1.85 or later):
+
+```toml
+[dependencies]
+vernier-src = { git = "https://github.com/yohakucraft/vernier-src", tag = "v0.1.0" }
+```
+
 ```rust
 use std::sync::Arc;
 use vernier_src::{Error, Kernel, PhaseBank, Prototype, Ratio, Stream, quantize};
